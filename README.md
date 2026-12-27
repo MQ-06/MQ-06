@@ -27,6 +27,6 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/v6/skills-phone.svg" /><img src="assets/v6/skills.svg" width="100%" alt="Skills. AI Agents: RAG, LangGraph, LangChain, Tool calling, Claude, OpenAI, Gemini, Multi-agent, Ollama, Groq, LLM evals, Guardrails, Hybrid search, Fine-tuning. Voice and Automation: n8n, Retell, Realtime API, Whisper, Twilio, pyannote, Speech to text, Human handoff, WebSockets, Webhooks, FHIR R4, Job queues. Cloud and Servers: GCP, Cloud Run, Pub/Sub, Cloud Logging, AWS, Bedrock, Docker, Actions, APISIX, OTel, pytest, Playwright. Backend: Python, FastAPI, Go, NestJS, Node.js, Rails, Django, Celery, Postgres, pgvector, Redis, MongoDB. Data and ML: Databricks, PySpark, Delta Lake, Kafka, ClickHouse, PyTorch, TensorFlow, scikit-learn, OpenCV, XGBoost, pandas, Hugging Face. Web and Mobile: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Flutter, Dart, Firebase, HTML, CSS." /></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/v6/offclock-phone.webp" /><img src="assets/v6/offclock.webp" width="100%" alt="Off the clock: codes best from 2 to 6 AM, reads system design for fun, pair programs with Claude, finds bugs cute, fixes them on a walk, runs on chai" /></picture>
+<img src="assets/v6/terminal.webp" width="480" alt="cat off_the_clock.txt. Best hours: 2 AM to 6 AM. Reads: system design, for fun. Pairs with: Claude. Bugs: cute. Best fix: a good walk. Fuel: chai." />
 
 </div>
