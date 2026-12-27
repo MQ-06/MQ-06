@@ -8,12 +8,12 @@
 
 <h2>Projects</h2>
 
-<a href="https://backstory-ai.vercel.app"><img src="assets/v6/project-1.svg" width="404" alt="Backstory AI (Live demo). Ask why old code was written a certain way. It answers in plain English and links the proof. How it works: Commits and tickets go into pgvector. Hybrid search finds the evidence, an LLM on Groq writes the answer, and claims without a source are blocked." /></a>
-<img src="assets/v6/project-2.svg" width="404" alt="Clinic Saathi (Built and tested). A WhatsApp receptionist for clinics. It understands Urdu voice notes and books visits. How it works: Ten n8n workflows. Gemini reads the message, code checks every date and fee, and staff step in when it is unsure." />
-<img src="assets/v6/project-3.svg" width="404" alt="Aria (Voice AI). Answers the phone for an appliance repair shop. Callers just talk, and the AI talks back in real time. How it works: Calls come in through Twilio. The OpenAI Realtime API does the talking, with FastAPI and Postgres behind it." />
-<img src="assets/v6/project-4.svg" width="404" alt="Heckler (In the lab). An AI that attacks other AIs, so you find the weak spot before someone else does. How it works: It sends trick prompts, spots what leaked, suggests a fix, then attacks again to see if the fix holds." />
-<a href="https://github.com/MQ-06/STREETLIGHT-PK"><img src="assets/v6/project-5.svg" width="404" alt="StreetLight PK (On GitHub). Turns a photo of a broken road into a checked report for the right city department. How it works: EfficientNet sorts the photo. Fraud, GPS and community checks give it a trust score." /></a>
-<a href="https://github.com/MQ-06/SoundHive-AI"><img src="assets/v6/project-6.svg" width="404" alt="SoundHive AI (On GitHub). Watches beehives through their sensors and flags trouble early. How it works: Cleans over 400,000 sensor readings, builds hourly features, then compares models like XGBoost with a neural network." /></a>
+<a href="https://backstory-ai.vercel.app"><img src="assets/v6/project-1.svg" width="404" alt="Backstory AI (Live demo). Ask why old code was written that way. It answers with proof. How it works: Hybrid search over commits and tickets. No source, no answer." /></a>
+<img src="assets/v6/project-2.svg" width="404" alt="Clinic Saathi (Built and tested). A WhatsApp receptionist that understands Urdu voice notes. How it works: Gemini reads, code checks dates and fees, staff step in when needed." />
+<img src="assets/v6/project-3.svg" width="404" alt="Aria (Voice AI). Answers the phone for a repair shop and talks back in real time. How it works: Twilio carries the call, OpenAI Realtime does the talking." />
+<img src="assets/v6/project-4.svg" width="404" alt="Heckler (In the lab). Attacks other AIs to find the weak spot first. How it works: Sends trick prompts, suggests a fix, then attacks again." />
+<a href="https://github.com/MQ-06/STREETLIGHT-PK"><img src="assets/v6/project-5.svg" width="404" alt="StreetLight PK (On GitHub). Turns a photo of a broken road into a checked city report. How it works: EfficientNet sorts the photo. Fraud and GPS checks add trust." /></a>
+<a href="https://github.com/MQ-06/SoundHive-AI"><img src="assets/v6/project-6.svg" width="404" alt="SoundHive AI (On GitHub). Watches beehives through sensors and flags trouble early. How it works: Over 400,000 readings. XGBoost compared with a neural network." /></a>
 
 <h2>Skills</h2>
 
