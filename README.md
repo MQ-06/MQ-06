@@ -1,10 +1,18 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="assets/v6/header-phone.webp" /><img src="assets/v6/header.webp" width="100%" alt="Mariam Qadeem, AI Engineer. I design LLM agents, voice AI and RAG systems, from first prompt to production. Maru, a small robot, plugs a power cable into the name, the letters light up, and Maru says: I’m Maru, Mariam’s agent. Welcome, everyone!" /></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/v6/header-phone.webp" /><img src="assets/v6/header.webp" width="100%" alt="Mariam Qadeem, AI Engineer. I design LLM agents, voice AI and RAG systems. A letter goes missing from the name. Maru, a small robot, flies in and throws it back into place. Maru says: Found the bug. I’m Maru, Mariam’s agent. Welcome, everyone!" /></picture>
 
 <a href="https://mariamqadeem.vercel.app"><img src="assets/v6/link-1.webp" width="108" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/mariam-qadeem-9aa839202"><img src="assets/v6/link-2.webp" width="106" alt="LinkedIn" /></a>
 <a href="mailto:mariamqadeem006@gmail.com"><img src="assets/v6/link-3.webp" width="84" alt="Email" /></a>
+
+<h2>Code contributions</h2>
+
+<picture><source media="(max-width: 600px)" srcset="assets/v6/contributions-phone.svg" /><img src="assets/v6/contributions.svg" width="100%" alt="My GitHub year: contributions, commits, public repos, active days and languages" /></picture>
+
+<h2>How I engineer</h2>
+
+<picture><source media="(max-width: 600px)" srcset="assets/v6/engineer-phone.webp" /><img src="assets/v6/engineer.webp" width="100%" alt="No source, no answer: Backstory AI blocks any claim it cannot link back to a real commit or ticket. AI talks, code decides: in Clinic Saathi, plain code checks every date and fee. Know when to stop: when Clinic Saathi is unsure, it hands the chat to a real person. Break it first: Heckler attacks an AI, suggests a fix, then attacks again." /></picture>
 
 <h2>Projects</h2>
 
@@ -19,17 +27,6 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/v6/skills-phone.svg" /><img src="assets/v6/skills.svg" width="100%" alt="Skills. AI Agents: RAG, LangGraph, LangChain, Tool calling, Claude, OpenAI, Gemini, Multi-agent, Ollama, Groq, LLM evals, Guardrails, Hybrid search, Fine-tuning. Voice and Automation: n8n, Retell, Realtime API, Whisper, Twilio, pyannote, Speech to text, Human handoff, WebSockets, Webhooks, FHIR R4, Job queues. Cloud and Servers: GCP, Cloud Run, Pub/Sub, Cloud Logging, AWS, Bedrock, Docker, Actions, APISIX, OTel, pytest, Playwright. Backend: Python, FastAPI, Go, NestJS, Node.js, Rails, Django, Celery, Postgres, pgvector, Redis, MongoDB. Data and ML: Databricks, PySpark, Delta Lake, Kafka, ClickHouse, PyTorch, TensorFlow, scikit-learn, OpenCV, XGBoost, pandas, Hugging Face. Web and Mobile: TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Tailwind, Flutter, Dart, Firebase, HTML, CSS." /></picture>
 
-<h2>Code contributions</h2>
-
-<picture><source media="(max-width: 600px)" srcset="assets/v6/contributions-phone.svg" /><img src="assets/v6/contributions.svg" width="100%" alt="My GitHub contributions over the last year" /></picture>
-
-<h2>Fun facts</h2>
-
-<img src="assets/v6/fact-1.webp" width="268" alt="2 to 6 AM My best coding hours." />
-<img src="assets/v6/fact-2.webp" width="268" alt="8 cups Of chai on a normal day." />
-<img src="assets/v6/fact-3.webp" width="268" alt="Bugs? Cute. Errors? Also cute." />
-<img src="assets/v6/fact-4.webp" width="268" alt="Claude My pair programmer and 3 AM therapist." />
-<img src="assets/v6/fact-5.webp" width="268" alt="System design I read articles about it for fun." />
-<img src="assets/v6/fact-6.webp" width="268" alt="A good walk It fixes more bugs than my debugger." />
+<picture><source media="(max-width: 600px)" srcset="assets/v6/offclock-phone.webp" /><img src="assets/v6/offclock.webp" width="100%" alt="Off the clock: codes best from 2 to 6 AM, reads system design for fun, pair programs with Claude, finds bugs cute, fixes them on a walk, runs on chai" /></picture>
 
 </div>
