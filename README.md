@@ -2,9 +2,9 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/v6/header-phone.svg" /><img src="assets/v6/header.svg" width="100%" alt="Mariam Qadeem, AI Engineer. I design LLM agents, voice AI and RAG systems. A letter goes missing from the name. Maru, a small robot, flies in and throws it back into place. Maru says: Found the bug. I’m Maru, Mariam’s agent. Welcome, everyone!" /></picture>
 
-<a href="https://mariamqadeem.vercel.app"><img src="assets/v6/link-1.svg" width="119" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mariam-qadeem-9aa839202"><img src="assets/v6/link-2.svg" width="117" alt="LinkedIn" /></a>
-<a href="mailto:mariamqadeem006@gmail.com"><img src="assets/v6/link-3.svg" width="94" alt="Email" /></a>
+<a href="https://mariamqadeem.vercel.app"><img src="assets/v6/link-1.svg" width="94" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mariam-qadeem-9aa839202"><img src="assets/v6/link-2.svg" width="92" alt="LinkedIn" /></a>
+<a href="mailto:mariamqadeem006@gmail.com"><img src="assets/v6/link-3.svg" width="72" alt="Email" /></a>
 
 <h2>Projects</h2>
 
